@@ -1,0 +1,478 @@
+html,
+body{
+  height: 100%; 
+}
+
+.background{
+  position: fixed;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  background-color:rgba(0,0,0,0.4);
+  transition: 1s;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.pop-up{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  z-index: 3;
+  width: 50%;
+  transition: 1s;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.pop-up-message {
+  border: solid 1px;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  padding: 2% 4%;
+}
+
+.pop-up-message__text{
+  font-size: 2vw;
+  text-align: center;
+  margin: 5% 3%;
+}
+
+.pop-up-message__close{
+  position: relative;
+  left: 80%;
+  width: 10%;
+}
+
+/*============== ポップアップ表示アニメーション ==============*/
+
+.open{
+  animation-name: displayMessage;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+  transition-timing-function : ease-out;
+}
+
+@keyframes displayMessage {
+  0% {
+  }
+  100% {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.close{
+  animation-name: closeMessage;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+  transition-timing-function : ease-out;
+}
+
+@keyframes closeMessage {
+  0% {
+    visibility: visible;
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/*メインイメージ*/
+.application-image{
+	background-color:azure;
+	position: relative;
+}
+
+.application-image img{
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+	opacity: 0.2;
+}
+
+.application-image h1{
+	width:200px; /*縮小時の文字崩れ対策*/
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	font-size: 50px;
+}
+
+/*メイン応募フォーム*/
+.application{
+	width: 90%;
+	margin: 50px auto;
+}
+
+.application-title{
+	font-size: 30px;
+	line-height: 10px;
+	margin-left: 20px;
+}
+
+hr{
+	border-top: thick solid;
+	width: 600px;
+}
+
+.application-form__title{
+	margin: 50px 0 10px ;
+	text-align: center;
+	font-size: 30px;
+}
+
+/*入力フォーム*/
+
+.icon-size{
+	width: 35px;
+	position: relative;
+	top: 2px;
+}
+
+::placeholder{
+	color: #D8D8D8;
+}
+
+.application-form{
+	border: solid 3px;
+	height: 40px;
+	margin: 0px auto;
+	font-size: 18px;
+}
+
+.application-form__row{
+	border: solid 1px;
+}
+
+.application-form__head{
+	text-align: left;
+	padding: 10px;
+	width: 200px;
+	border: solid 1px;
+	background-color: #EFFBEF;
+}
+
+.application-form__data{
+	width: 500px;
+	padding: 10px;
+	vertical-align: middle;
+}
+
+.application-form__default{
+	width: 300px;
+	height: 30px;
+	font-size: 18px;
+}
+
+/*性別*/
+
+.application-form__sex{
+	position: relative;
+	top: -3px;
+}
+
+.focus:hover{
+	color: #BDBDBD;
+	-webkit-transition: all 0.3s ease;
+	-moz-transition: all 0.3s ease;
+	-o-transition: all 0.3s ease;
+	transition: all  0.3s ease;
+}
+
+/*生年月日*/
+
+.application-form__year{
+	width: 70px;
+	height: 30px;
+	font-size: 18px;
+}
+
+.turn{
+	display: inline;
+}
+
+.application-form__month{
+	width: 50px;
+	height: 30px;
+	font-size: 18px;
+	margin: 0 0 0 10px;
+}
+
+.application-form__day{
+	width: 50px;
+	height: 30px;
+	font-size: 18px;
+	margin: 0 0 0 10px;
+}
+
+.application-form__data span{
+	font-size: 18px;
+	vertical-align: bottom;
+}
+
+.application-form__Prefectures{
+	width: 100px;
+	height: 30px;
+	font-size: 18px;
+}
+
+.application-form__Municipalities{
+	width: 250px;
+	height: 30px;
+	font-size: 18px;
+}
+
+.application-form__address{
+	width: 450px;
+	height: 30px;
+	font-size: 18px;
+}
+
+/**/
+
+.application-form__experience{
+	position: relative;
+	top: -3px;
+}
+
+.application-form__qualification{
+	margin: 10px 0px;
+}
+
+.experience-area{
+	width: 350px;
+	height: 100px;
+	font-size: 16px;
+	margin-top: 15px;
+}
+
+.application-form__textarea{
+	margin: 10px auto;
+	width: 450px;
+	height: 150px;
+	font-size: 17px;
+}
+
+.experience-area,
+.application-form__textarea{
+	line-height: 20px;
+}
+
+.application-form__reset{
+	width: 650px;
+	margin: 10px auto;
+	text-align:right;
+}
+
+.application-form__reset input{
+	width: 75px;
+	padding: 2px;
+	font-size: 13px;
+	text-decoration: none;
+	background-color: #FF0000;
+	border-radius: 10px;
+	color: white;
+	transition: .2s;
+}
+
+.application-form__reset input:hover{
+	opacity: 0.4;
+	cursor: pointer;
+}
+
+.application-form__submit{
+	display: flex;
+	justify-content: center;
+}
+
+.application-form__submit input{
+	width: 180px;
+	padding: 5px;
+	font-size: 25px;
+	text-decoration: none;
+	border: 1px solid #FF0000;
+	border-radius: 10px;
+	transition: .5s;
+}
+
+.application-form__submit input:hover{
+	color: white;
+	background-color: #FF0000;
+	cursor: pointer;
+}
+
+
+/* ========== iPad版の設定 =========== */
+
+@media(max-width: 768px){
+	
+/*入力フォーム*/
+	
+	hr{
+		width: 90%;
+	}
+	
+	.application-form{
+		width: 90%;
+	}
+	
+	.application-form,
+	.application-form__default,
+	.application-form__year,
+	.application-form__month,
+	.application-form__day,
+	.application-form__data span,
+	.application-form__Prefectures,
+	.application-form__Municipalities,
+	.application-form__address,
+	.experience-area,
+	.application-form__textarea{
+		font-size: 15px;
+	}
+	
+	.application-form__address{
+		width: 90%;
+	}
+	
+	.experience-area{
+		width: 90%;
+	}
+	
+	.application-form__textarea{
+		width: 90%;
+		height: 100px;
+	}
+	
+	.application-form__reset{
+		width: 90%;
+	}
+	
+}
+
+/* ========== SP版の設定 =========== */
+	
+@media(max-width: 414px){
+	
+	.header-estimate{
+		display: none;
+	}
+	
+	.header-estimate__decoration{
+		font-size: 20px;
+		width: 90px;
+		line-height: 25px;
+		padding-top: 5px;
+	}
+	
+	.application-image h1{
+		font-size: 35px;
+		width: 140px;
+	}
+	
+	.application-image img{
+		height: 200px;
+	}
+	
+	.application-title{
+		text-align: center;
+		margin: auto;
+		font-size: 25px;
+	}
+	
+	hr{
+		border-top: solid 1px;
+		width: 90%;
+		margin: 15px auto;
+	}
+
+	
+/*入力フォーム*/
+	
+	.application-form__title{
+		font-size: 25px;
+	}
+	
+	.icon-size{
+		width: 25px;
+	}
+	
+	.application-form{
+		width: 340px;
+	}
+	
+	::placeholder{
+		font-size: 13px;
+	}
+	
+	.application-form__head{
+		width: 70px;
+		font-size: 13px;
+		padding: 10 5px;
+	}
+	
+	.application-form__data{
+		width: 200px;
+	}
+	
+	.application-form__birthday{
+		margin-top: 10px;
+		margin-bottom: 10px;
+	}
+	
+	.application-form__year{
+		width: 100px;
+		margin-bottom: 
+	}
+	
+	.turn{
+		display: block;
+		margin-top: 10px;
+	}
+	
+	.application-form__month{
+		width: 60px;
+		margin-left: 0px;
+	}
+	
+	.application-form__day{
+		width: 60px;
+	}
+	
+	.application-form__default,
+	.application-form__Municipalities,
+	.application-form__address,
+	.experience-area,
+	.application-form__textarea{
+		width: 220px;
+	}
+	
+	.application-form__Prefectures{
+		font-size: 13px;
+	}
+	
+	.application-form__qualification{
+		width: 160px;
+	}
+	
+	.application-form__reset input{
+		font-size: 12px;
+	}
+	
+	.application-form__submit{
+	}
+
+	.application-form__submit input{
+		width: 160px;
+		padding: 3px 0;
+		font-size: 20px;
+		font-weight: 500;
+		border-radius: 5px;
+	}
+}
+	

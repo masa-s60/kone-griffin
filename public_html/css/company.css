@@ -1,0 +1,124 @@
+.main-decorayion{
+	background-color:antiquewhite;
+}
+
+.infomation-image{
+	background-color:azure;
+	position: relative;
+}
+
+.infomation-image img{
+	width: 100%;
+	height: 250px;
+	object-fit: cover;
+	opacity: 0.2;
+}
+
+.infomation-image__title{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	font-size: 50px;
+	text-align: center;
+}
+
+/*会社情報*/
+
+.infomation{
+	width: 90%;
+	margin: auto;
+}
+
+.overview-font{
+	font-size: 30px;
+	margin-top: 50px;
+	margin-left: 15%;
+}
+
+hr{
+	border-top: thick solid;
+	width: 75%;
+	margin: 15px auto;
+}
+
+.info-frame{
+	font-size: 18px;
+	width: 	700px;
+	margin: 30px auto 50px;
+}
+
+.info-frame__row{
+	border-top: solid 1.5px #A4A4A4;
+}
+
+.info-frame__head{
+	background-color: #E0F8F7;
+	padding: 10px;
+	text-align: left;
+	width: 100px;
+}
+
+.info-frame__data{
+	padding: 20px 10px;
+}
+
+.info-frame__underline{
+	border-bottom: solid 1.5px #A4A4A4;
+}
+
+/* ========== iPad版の設定 =========== */
+
+@media(max-width: 768px){
+	
+	.info-frame{
+		width: 90%;
+		font-size: 16px;
+	}
+	
+	.english-escape{
+		word-break: break-all; /*英語の記述は（特にURL）などは折り返さないよう設定されている*/
+	}
+	
+	.info-frame__head,
+	.info-frame__data{
+		padding: 15px;
+	}
+
+@media(max-width: 414px){
+	
+	.infomation-image img{
+		height: 200px;
+	}
+	
+	.infomation-image h1{
+		font-size: 35px;
+		width: 140px;
+	}
+	
+	.info-frame{
+		width: 95%;
+	}
+	
+	.overview-font{
+		font-size: 25px;
+	}
+	
+	hr{
+		border-top: solid 1px;
+		margin: 10px auto;
+	}
+	
+	.info-frame__head,
+	.info-frame__data{
+		padding: 15px 10px;
+	}
+	
+	.info-frame__head{
+		width: 70px;
+	}
+	
+}
+
+@media(max-width: 375px){
+}
